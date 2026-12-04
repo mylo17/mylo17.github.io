@@ -46,8 +46,6 @@ export const uses: { title: string; items: { name: string; href?: string; note: 
       { name: "Vicinae", note: "launcher" },
       { name: "Spotify", href: "https://spotify.com", note: "music" },
       { name: "Signal", href: "https://signal.org", note: "messaging" },
-      { name: "BetterDisplay", href: "https://github.com/waydabber/BetterDisplay", note: "display settings" },
-      { name: "Little Snitch", href: "https://www.obdev.at/products/littlesnitch/", note: "network monitor" },
     ],
   },
   {
@@ -56,7 +54,7 @@ export const uses: { title: string; items: { name: string; href?: string; note: 
       { name: "MacBook Pro M5", note: "16 GB" },
       { name: "Logitech MX Mechanical Mini", note: "keyboard" },
       { name: "ProtoArc EM11", note: "vertical mouse" },
-      { name: "AirPods", note: "headphones" },
+      { name: "AirPods Pro 2", note: "headphones" },
     ],
   },
 ];
