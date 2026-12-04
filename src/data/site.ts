@@ -4,63 +4,15 @@ export const cvPath = "/Milo_Restelli_CV.pdf";
 
 export const links = [
   { label: "email", href: "mailto:milo.restelli@gmail.com" },
-  { label: "github/", href: "https://github.com/mylo17", dir: true },
-  { label: "telegram", href: "https://t.me/WeLoveYouMylo" },
+  { label: "linkedin", href: "https://www.linkedin.com/in/milorestelli/" },
   { label: "cv.pdf", href: cvPath },
 ];
 
+// shown on /about: jobs only, the rest is in the PDF
 export const career = [
-  {
-    when: "2025 — now",
-    role: "Software Engineer (consultant)",
-    where: "Bit S.p.A.",
-    note: "Agos via Reply: moving a legacy Java system to Quarkus microservices on Kubernetes, with AWS Glue ETL jobs. Before that, BPER via GFT: Scala components for a Spark credit-limit engine.",
-  },
-  {
-    when: "2024 — 2025",
-    role: "Software Engineer (consultant)",
-    where: "LC Service",
-    note: "UniCredit via Reply: REST services and L2/L3 support on an internal banking platform; made key internal flows about 20% faster.",
-  },
-  {
-    when: "2022 — 2024",
-    role: "Junior Software Engineer",
-    where: "Brain Management",
-    note: "Backend features for the company's internal product, and part of a tool that automates code conversions.",
-  },
-  {
-    when: "2021 — 2022",
-    role: "Java Developer Programme",
-    where: "Generation Italy",
-    note: "480-hour software engineering bootcamp.",
-  },
-  {
-    when: "2018 — 2023",
-    role: "Computer Science",
-    where: "Università degli Studi di Milano",
-    note: "",
-  },
-];
-
-export const stack = [
-  "java", "scala", "quarkus", "spring boot", "apache camel",
-  "spark", "kafka", "aws glue", "kubernetes", "docker",
-];
-
-export const languages = [
-  { code: "it_IT", level: "native" },
-  { code: "en_GB", level: "C1" },
-  { code: "fr_FR", level: "B2" },
-  { code: "de_DE", level: "B1" },
-];
-
-// short version shown on the home page
-export const usesShort = [
-  { key: "editor", value: "VS Code · Eclipse" },
-  { key: "terminal", value: "Windows Terminal" },
-  { key: "browser", value: "Firefox + DuckDuckGo · Chrome" },
-  { key: "notes", value: "Logseq" },
-  { key: "keyboard", value: "Drevo Tyrfing V2, Outemu browns" },
+  { when: "2025 — now", role: "Software Engineer", where: "Bit S.p.A." },
+  { when: "2024 — 2025", role: "Software Engineer", where: "LC Service" },
+  { when: "2022 — 2024", role: "Junior Software Engineer", where: "Brain Management" },
 ];
 
 // full "uses" page

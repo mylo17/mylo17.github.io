@@ -1,0 +1,24 @@
+---
+import Base from "../layouts/Base.astro";
+import { career, cvPath } from "../data/site";
+---
+
+<Base title="About — Milo Restelli">
+  <div class="cmd"><b>$</b> cat about.txt</div>
+  <p>
+    I'm a backend software engineer. I build Java and Scala services for fintech and banking:
+    microservices, data pipelines, and moving legacy systems to the cloud.
+  </p>
+  <p>Off the keyboard I play rugby and go plane spotting.</p>
+
+  <div class="cmd"><b>$</b> git log --oneline</div>
+  <ol class="log">
+    {career.map((c) => (
+      <li>
+        <span class="when">{c.when}</span>
+        <span>{c.role} <span class="dim">@</span> <span class="where">{c.where}</span></span>
+      </li>
+    ))}
+  </ol>
+  <p style="margin-top: 16px"><a href={cvPath}>full cv (pdf) →</a></p>
+</Base>
