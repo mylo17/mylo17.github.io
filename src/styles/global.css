@@ -86,7 +86,7 @@ p { margin: 0 0 12px; }
 /* key/value rows */
 .kv { border-collapse: collapse; width: 100%; }
 .kv td { padding: 2px 0; vertical-align: top; }
-.kv td:first-child { width: 22ch; padding-right: 2ch; }
+.kv td:first-child { width: 30ch; padding-right: 2ch; }
 
 
 .site-footer {

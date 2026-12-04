@@ -15,32 +15,46 @@ export const career = [
   { when: "2022 — 2024", role: "Junior Software Engineer", where: "Brain Management" },
 ];
 
-// full "uses" page
+// "uses" page
 export const uses: { title: string; items: { name: string; href?: string; note: string }[] }[] = [
   {
-    title: "development",
+    title: "editors",
     items: [
-      { name: "Visual Studio Code", href: "https://code.visualstudio.com", note: "my all-round editor. Config and extensions in my gists" },
-      { name: "Eclipse", href: "https://eclipse.org", note: "for the bigger Java projects VS Code doesn't handle well" },
-      { name: "Windows Terminal", href: "https://github.com/microsoft/terminal", note: "best terminal on Windows" },
+      { name: "IntelliJ IDEA", href: "https://www.jetbrains.com/idea/", note: "Java and Scala, at work and at home" },
+      { name: "Zed", href: "https://zed.dev", note: "fast editor for everything else" },
+    ],
+  },
+  {
+    title: "ai",
+    items: [
+      { name: "Claude Code", href: "https://claude.com/claude-code", note: "coding agent in the terminal" },
+      { name: "Claude", href: "https://claude.ai", note: "desktop app" },
+    ],
+  },
+  {
+    title: "terminal",
+    items: [
+      { name: "Ghostty", href: "https://ghostty.org", note: "terminal, with zsh" },
+      { name: "Fira Code Nerd Font", href: "https://www.nerdfonts.com", note: "font for the terminal" },
     ],
   },
   {
     title: "apps",
     items: [
-      { name: "Firefox", href: "https://www.mozilla.org/firefox/", note: "privacy-focused browsing, with DuckDuckGo" },
-      { name: "Chrome", href: "https://google.com/chrome", note: "fast and polished" },
-      { name: "Bitwarden", href: "https://bitwarden.com", note: "open-source password manager, self-hostable" },
-      { name: "Logseq", href: "https://logseq.com", note: "open-source notes, Roam-style" },
+      { name: "Crest", note: "browser" },
+      { name: "Proton Pass", href: "https://proton.me/pass", note: "password manager" },
+      { name: "Vicinae", note: "launcher" },
       { name: "Spotify", href: "https://spotify.com", note: "music" },
+      { name: "Signal", href: "https://signal.org", note: "messaging" },
     ],
   },
   {
     title: "hardware",
     items: [
-      { name: "Drevo Tyrfing V2", note: "keyboard, Outemu brown switches" },
-      { name: "Aukey GM-F4", note: "mouse" },
-      { name: "Custom PC", note: "Ryzen 5 2600, 16 GB Corsair Vengeance, Radeon RX 550" },
+      { name: "MacBook Pro M5", note: "16 GB" },
+      { name: "Logitech MX Mechanical Mini", note: "keyboard" },
+      { name: "ProtoArc EM11", note: "vertical mouse" },
+      { name: "AirPods Pro 2", note: "headphones" },
     ],
   },
 ];
