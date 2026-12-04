@@ -1,4 +1,4 @@
-# [Milo's personal website](https://mylo17.github.io)
+# [Milo's personal website](https://mrestelli.dev)
 
 Built with [Astro](https://astro.build): a minimal home page plus `/about` and `/uses`, dark theme, JetBrains Mono.
 
