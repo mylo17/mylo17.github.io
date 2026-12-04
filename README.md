@@ -1,10 +1,10 @@
 # [Milo's personal website](https://mylo17.github.io)
 
-Built with [Astro](https://astro.build): a single page plus a `/uses` page, dark theme, JetBrains Mono.
+Built with [Astro](https://astro.build): a minimal home page plus `/about` and `/uses`, dark theme, JetBrains Mono.
 
 ## Editing the content
 
-All the text (career, stack, languages, links, uses) is in [`src/data/site.ts`](src/data/site.ts).
+All the text (links, career, uses) is in [`src/data/site.ts`](src/data/site.ts).
 The CV that the site links to is [`public/Milo_Restelli_CV.pdf`](public/Milo_Restelli_CV.pdf): replace the file to update it.
 
 ## Running it locally
