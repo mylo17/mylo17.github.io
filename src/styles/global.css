@@ -53,6 +53,14 @@ a:hover, a:focus-visible { color: var(--green); text-decoration-color: var(--gre
 .site-header nav a:hover { color: var(--fg); }
 .site-header nav a::before { content: "./"; opacity: .5; }
 
+/* home */
+body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1; }
+main.home { display: flex; align-items: center; padding-bottom: 8vh; }
+.hero .cmd { margin-top: 0; }
+.hero .name { font-size: clamp(28px, 6vw, 40px); line-height: 1.2; letter-spacing: -.01em; }
+.hero .role { color: var(--dim); margin: 6px 0 28px; }
+
 /* prompt blocks */
 .cmd { color: var(--dim); margin: 44px 0 10px; scroll-margin-top: 24px; }
 .cmd b { color: var(--green); font-weight: 400; }
@@ -69,23 +77,15 @@ p { margin: 0 0 12px; }
 
 /* git log */
 .log { list-style: none; margin: 0; padding: 0; }
-.log li { display: grid; grid-template-columns: 13ch 1fr; gap: 0 2ch; padding: 6px 0; }
+.log li { display: grid; grid-template-columns: 13ch 1fr; gap: 0 2ch; padding: 3px 0; }
 .log .when { color: var(--dim); }
-.log .role { font-weight: 600; }
 .log .where { color: var(--green); }
-.log .note { grid-column: 2; color: var(--dim); font-size: 14px; }
 
 /* key/value rows */
 .kv { border-collapse: collapse; width: 100%; }
 .kv td { padding: 2px 0; vertical-align: top; }
-.kv td:first-child { color: var(--dim); width: 14ch; padding-right: 2ch; }
-.kv.wide td:first-child { width: 22ch; color: var(--fg); }
+.kv td:first-child { width: 22ch; padding-right: 2ch; }
 
-.btn {
-  display: inline-block; margin-top: 16px; padding: 6px 14px;
-  border: 1px solid var(--green); color: var(--green); text-decoration: none;
-}
-.btn:hover { background: var(--green); color: var(--bg); }
 
 .site-footer {
   margin-top: 72px; padding-top: 16px; border-top: 1px dashed var(--rule);
@@ -96,8 +96,6 @@ p { margin: 0 0 12px; }
 @media (max-width: 560px) {
   body { font-size: 14px; padding-top: 32px; }
   .log li { grid-template-columns: 1fr; }
-  .log .note { grid-column: 1; }
-  .kv td:first-child { width: 11ch; }
-  .kv.wide tr { display: block; padding: 4px 0; }
-  .kv.wide td { display: block; width: auto !important; }
+  .kv tr { display: block; padding: 4px 0; }
+  .kv td { display: block; width: auto !important; }
 }

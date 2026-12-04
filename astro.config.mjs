@@ -4,7 +4,6 @@ export default defineConfig({
   site: "https://mylo17.github.io",
   // old Hugo URLs
   redirects: {
-    "/about": "/#about",
-    "/cv": "/#work",
+    "/cv": "/Milo_Restelli_CV.pdf",
   },
 });
