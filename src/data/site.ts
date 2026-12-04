@@ -3,7 +3,7 @@
 export const cvPath = "/Milo_Restelli_CV.pdf";
 
 export const links = [
-  { label: "email", href: "mailto:milo.restelli@gmail.com" },
+  { label: "email", href: "mailto:hi@mrestelli.dev" },
   { label: "linkedin", href: "https://www.linkedin.com/in/milorestelli/" },
   { label: "cv.pdf", href: cvPath },
 ];
