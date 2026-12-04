@@ -1,0 +1,56 @@
+---
+import "../styles/global.css";
+import { cvPath } from "../data/site";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Milo Restelli — backend software engineer",
+  description = "Milo Restelli, backend software engineer: Java and Scala services for fintech and banking.",
+} = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#0f100d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="/" aria-label="Home"><span class="p">~ &gt;</span> milo<span class="cursor" aria-hidden="true"></span></a>
+      <nav aria-label="Main">
+        <a href="/#about">about</a>
+        <a href="/#work">work</a>
+        <a href="/uses/">uses</a>
+        <a href={cvPath}>cv.pdf</a>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <span>© {year} Milo Restelli</span>
+      <span>built with astro · <a href="https://github.com/mylo17/mylo17.github.io">source</a></span>
+    </footer>
+  </body>
+</html>
