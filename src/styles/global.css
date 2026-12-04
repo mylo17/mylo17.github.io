@@ -59,7 +59,6 @@ main { flex: 1; }
 main.home { display: flex; align-items: center; justify-content: center; padding-bottom: 8vh; }
 .hero { text-align: center; }
 .hero .ls { justify-content: center; }
-.hero .cmd { margin-top: 0; }
 .hero .name { font-size: clamp(30px, 7vw, 48px); line-height: 1.2; letter-spacing: -.01em; }
 .hero .role { color: var(--dim); margin: 6px 0 28px; }
 
