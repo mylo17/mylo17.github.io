@@ -1,0 +1,59 @@
+---
+import Base from "../layouts/Base.astro";
+import { career, cvPath, languages, links, stack, usesShort } from "../data/site";
+---
+
+<Base>
+  <div class="cmd"><b>$</b> whoami</div>
+  <h1>Milo Restelli — backend software engineer.</h1>
+  <p class="dim">Java &amp; Scala services for fintech and banking.</p>
+
+  <div class="cmd" id="about"><b>$</b> cat about.txt</div>
+  <p>
+    I build backend systems: microservices, distributed data pipelines and the slow, careful work of
+    moving legacy code to the cloud. I like hard problems and learning something new every week.
+  </p>
+  <p>Off the keyboard I play rugby and go plane spotting.</p>
+  <p><span class="ok">●</span> open to roles abroad (EU/UK), hybrid or on-site.</p>
+
+  <div class="cmd" id="work"><b>$</b> git log --oneline career</div>
+  <ol class="log">
+    {career.map((c) => (
+      <li>
+        <span class="when">{c.when}</span>
+        <span><span class="role">{c.role}</span> <span class="dim">@</span> <span class="where">{c.where}</span></span>
+        {c.note && <span class="note">{c.note}</span>}
+      </li>
+    ))}
+  </ol>
+  <a class="btn" href={cvPath} download>download full cv (pdf)</a>
+
+  <div class="cmd"><b>$</b> cat stack.txt</div>
+  <p>{stack.join(" · ")}</p>
+
+  <div class="cmd"><b>$</b> locale</div>
+  <table class="kv">
+    <tbody>
+      {languages.map((l) => (
+        <tr><td>{l.code}</td><td>{l.level}</td></tr>
+      ))}
+    </tbody>
+  </table>
+
+  <div class="cmd"><b>$</b> head uses.md</div>
+  <table class="kv">
+    <tbody>
+      {usesShort.map((u) => (
+        <tr><td>{u.key}</td><td>{u.value}</td></tr>
+      ))}
+    </tbody>
+  </table>
+  <p style="margin-top: 12px"><a href="/uses/">full list →</a></p>
+
+  <div class="cmd" id="contact"><b>$</b> ls ~/links</div>
+  <div class="ls">
+    {links.map((l) => (
+      <a class={l.dir ? "dir" : undefined} href={l.href}>{l.label}</a>
+    ))}
+  </div>
+</Base>

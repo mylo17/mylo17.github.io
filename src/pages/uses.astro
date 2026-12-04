@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import { uses } from "../data/site";
+---
+
+<Base title="Uses — Milo Restelli" description="The tools, apps and hardware Milo Restelli uses every day.">
+  <div class="cmd"><b>$</b> cat uses.md</div>
+  <h1>Things I use every day.</h1>
+  <p class="dim">Inspired by <a href="https://uses.tech">uses.tech</a>.</p>
+
+  {uses.map((group) => (
+    <>
+      <div class="cmd"><b>#</b> {group.title}</div>
+      <table class="kv wide">
+        <tbody>
+          {group.items.map((i) => (
+            <tr>
+              <td>{i.href ? <a href={i.href}>{i.name}</a> : i.name}</td>
+              <td class="dim">{i.note}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </>
+  ))}
+
+  <p style="margin-top: 32px"><a href="/">← cd ~</a></p>
+</Base>
